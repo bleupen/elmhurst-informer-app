@@ -1,0 +1,19 @@
+# Enrollment & Net Tuition Forecaster — Elmhurst University apps pilot
+#
+# Data today lives in the app's own workspace (migrations/):
+#   - Public reference data: WICHE Illinois HS graduates, ISBE enrollment by grade/county,
+#     Elmhurst's published Data Book totals.
+#   - DEMO admissions data (elm_ftfy_funnel, elm_melt_timing, elm_new_student_origin,
+#     elm_cohort) standing in for Elmhurst's Informer datasets.
+#
+# Going live: declare dependency slots for Elmhurst's admissions/aid datasets here
+# (e.g. a Slate application dataset and a Colleague census dataset), and have the
+# server routes read through context.<slot> instead of the elm_* demo tables.
+# The forecast model and the pages don't change.
+
+requires:
+  informer: '>=2026.2.0'
+
+dependencies: {}
+
+# The copilot calls POST /api/models/{model}/_chat, which every App is granted.
